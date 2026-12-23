@@ -1,0 +1,18 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probability Distribution Calculator & Simulator</title><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css"><link rel="stylesheet" href="theme.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly.min.js"></script></head><body>
+<header><div class="bar"><strong>📊 Probability Lab</strong><nav><a href="#form">Parameter</a><a href="#hasil">Hasil</a><a href="#simulasi">Simulasi</a><a href="#langkah">Langkah</a><a href="#ai">AI</a></nav>
+<button id="theme" aria-label="Ganti tema terang/gelap" title="Ganti tema">☀️</button></div></header>
+<main><div class="layout"><section id="form"><label>Kategori</label><select id="kind"><option value="discrete">Diskrit</option><option value="continuous">Kontinu</option></select>
+<label>Distribusi</label><select id="dist"></select><div id="params"></div>
+<label>Pertanyaan</label><select id="op"></select><label>x (atau a)</label><input id="x" type="number" step="any" value="2">
+<div id="bw"><label>b</label><input id="b" type="number" step="any" value="5"></div><button id="calc">Hitung</button><p id="err" role="alert"></p></section>
+<div class="content"><section id="empty">Isi parameter lalu klik <b>Hitung</b> untuk melihat hasil.</section><div id="view" hidden><section id="info"></section><section id="hasil"><div id="prob" class="big"></div><div id="pdf"></div><div id="cdf"></div></section>
+<section id="simulasi"><h3>Animasi Simulasi Soal</h3><p id="question"></p><label for="n">Jumlah percobaan</label><input id="n" type="number" value="2000" min="10" max="20000"><button id="start">Start</button><button id="pause">Pause</button><button id="reset">Reset</button><div id="trial" aria-live="off"></div><div id="tally"></div><div id="sim"></div><p id="stat"></p></section>
+<section id="langkah"><h3>Langkah Penyelesaian</h3><div id="steps"></div></section>
+</div></div></div>
+<section id="ai" hidden><h3>Rangkuman & Contoh Soal</h3><button id="gen">Generate AI</button><div id="ai-out" class="ai"></div></section>
+</div></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js"></script>
+<script src="sim.js"></script><script src="render.js"></script><script src="app.js"></script></body></html>
